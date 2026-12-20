@@ -47,7 +47,7 @@ A passionate Python developer interested in building web applications and learni
 
 ## Projects
 
-### 1. ShopKart – E-commerce Website
+### 1. ShopKart – E-commerce Website                  [View Project](https://github.com/srirammanoharan67/ShopKart)
 - Developed an e-commerce web application using Python and Django.
 - Implemented product management and category-based product listings.
 - Worked with database operations and product image management.
@@ -55,16 +55,16 @@ A passionate Python developer interested in building web applications and learni
 
 **Technologies:** Python, Django, MySQL, HTML, CSS, Bootstrap
 
-[View Project](https://github.com/srirammanoharan67/ShopKart)
 
-### 2. Job Portal – Full Stack Web Application
+
+### 2. Job Portal – Full Stack Web Application          [View Project](https://github.com/srirammanoharan67/Job-Portal)
 - Developed a job portal application where candidates can explore available job opportunities.
 - Implemented job listing and job application functionality.
 - Built REST APIs using Django REST Framework.
 - Developed the frontend using React.
 
 **Technologies:** Python, Django REST Framework, React.js, PostgreSQL
-[View Project](https://github.com/srirammanoharan67/Job-Portal)
+
 ### 3. YouTube Video Summarizer
 - Developed an application to summarize YouTube videos.
 - Integrated YouTube transcript extraction and Whisper for transcription.
