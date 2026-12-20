@@ -1,16 +1,103 @@
-## Hi there 👋
+# Hi, I'm Sriram Manoharan 👋
 
-<!--
-**srirammanoharan67/srirammanoharan67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | AI Engineer  | Python FullStack Developer
 
-Here are some ideas to get you started:
+A passionate Python developer interested in building web applications and learning AI technologies. I enjoy solving problems, developing practical projects, and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Sc. Artificial Intelligence & Machine Learning (2025)
+- 💻 Interested in Python Development and AI Engineering
+- 🌱 Currently learning LLMs, RAG and AI Agents
+- 📍 Chennai, Tamil Nadu, India
+- 🎯 Looking for opportunities as a Python Developer / AI Engineer / Python FullStack Developer
+
+---
+
+## Technical Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- SQL
+
+**Web Development**
+- Django
+- Django REST Framework
+- React.js
+- HTML5
+- CSS3
+
+**Databases**
+- MySQL
+- PostgreSQL
+
+**Tools & Technologies**
+- Git & GitHub
+- Postman
+- REST APIs
+- VS Code
+
+**AI & Machine Learning**
+- Machine Learning
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+
+---
+
+## Projects
+
+### 1. ShopKart – E-commerce Website
+- Developed an e-commerce web application using Python and Django.
+- Implemented product management and category-based product listings.
+- Worked with database operations and product image management.
+- Used MySQL and Bootstrap.
+
+**Technologies:** Python, Django, MySQL, HTML, CSS, Bootstrap
+
+[View Project](https://github.com/srirammanoharan67/ShopKart)
+
+### 2. Job Portal – Full Stack Web Application
+- Developed a job portal application where candidates can explore available job opportunities.
+- Implemented job listing and job application functionality.
+- Built REST APIs using Django REST Framework.
+- Developed the frontend using React.
+
+**Technologies:** Python, Django REST Framework, React.js, PostgreSQL
+[View Project](https://github.com/srirammanoharan67/Job-Portal)
+### 3. YouTube Video Summarizer
+- Developed an application to summarize YouTube videos.
+- Integrated YouTube transcript extraction and Whisper for transcription.
+- Implemented multilingual support and document export functionality.
+
+**Technologies:** Python, Streamlit, Whisper, YouTube Transcript API
+
+---
+
+## Currently Learning
+
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- Building AI-powered applications
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srirammanoharan67&show_icons=true&hide_border=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srirammanoharan67&layout=compact&hide_border=true&theme=default)
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [Sriram Manoharan](https://www.linkedin.com/in/sriram-manoharan-147787288/)
+- **Email:** [sriramcreative22@gmail.com](mailto:sriramcreative22@gmail.com)
+- **GitHub:** [srirammanoharan67](https://github.com/srirammanoharan67)
+
+---
+
+*Always learning, building, and growing as a developer.*
