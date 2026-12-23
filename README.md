@@ -26,4 +26,5 @@ B.Sc. Artificial Intelligence & Machine Learning graduate (2025), passionate abo
 ---
 
 *Always learning and building.*
+---
 *Scroll Down To View All My Projects Repositories*
