@@ -10,7 +10,7 @@ B.Sc. Artificial Intelligence & Machine Learning graduate (2025), passionate abo
 
 ### Technical Skills
 
-- **Languages:** Python, JavaScript, SQL
+- **Languages:** Python, JavaScript, MySQL
 - **Backend:** Django, Django REST Framework
 - **Frontend:** HTML, CSS, React.js
 - **Databases:** MySQL, PostgreSQL
