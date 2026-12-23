@@ -24,7 +24,4 @@ B.Sc. Artificial Intelligence & Machine Learning graduate (2025), passionate abo
 - [GitHub](https://github.com/srirammanoharan67)
 
 ---
-
-*Always learning and building.*
----
 *Scroll Down To View All My Projects Repositories*
